@@ -112,7 +112,7 @@ export default function ContactPage() {
                   <Phone className="h-8 w-8 text-accent mx-auto mb-4" />
                   <h3 className="font-serif text-xl font-semibold mb-2">Phone</h3>
                   <p className="text-muted-foreground">
-                    <a href="tel:+254790473611" className="hover:text-accent transition-colors">
+                    <a href="tel:+254719431878" className="hover:text-accent transition-colors">
                       +254719431878
                     </a>
                     <br />
@@ -288,7 +288,7 @@ export default function ContactPage() {
                         variant="outline"
                         className="w-full border-accent text-accent hover:bg-accent hover:text-accent-foreground bg-transparent"
                       >
-                        <a href="tel:+254790473611" className="flex items-center justify-center">
+                        <a href="tel:+254719431878" className="flex items-center justify-center">
                           <Phone className="mr-2 h-4 w-4" />
                           Call Now
                         </a>
